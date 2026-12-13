@@ -189,6 +189,7 @@ section{padding:clamp(72px,10vw,150px) 0}
 .card .eoc img{width:auto;height:80%;object-fit:contain}
 .eoc img:nth-child(2){transform:translateY(-14px)}
 .eop{background:none}.eop img{border-radius:14px;border:1px solid var(--line)}
+.card .im.eol{background:#dcf6f5;display:grid;place-items:center}.card .eol img{width:auto;height:62%;object-fit:contain}
 .lgc,.card .im.lgc{background:radial-gradient(circle at 15% 0%,rgba(150,190,255,.28),transparent 50%),radial-gradient(circle at 90% 100%,rgba(230,170,255,.28),transparent 50%),#1b1b1f;display:grid;place-items:center}
 .card .lgc img{width:min(46%,280px);height:auto;object-fit:contain}
 @media(max-width:680px){.grid{grid-template-columns:1fr}}
@@ -408,7 +409,7 @@ const P=[
 <div class="mdk mfeat">${[['ms-home.jpg','Home','Budget, what\'s left and the next bill due, all above the fold, with one-tap split, add and savings.'],['ms-add.jpg','Add an expense','A category grid and a single amount field, so logging a spend takes a few seconds.'],['ms-insights.jpg','Insights','Weekly, monthly and yearly views with a daily breakdown and budget rings per category.'],['ms-persona.jpg','Know your money mind','A monthly reflection that names your spending persona and the habits behind it, without judgement.']].map((f,i)=>`<div class="mrow${i%2?' rev':''}"><img class="msh" src="${f[0]}" alt="${f[1]} screen"><div><span class="mnum">0${i+1}</span><h4>${f[1]}</h4><p>${f[2]}</p></div></div>`).join('')}</div>
 <div class="mdk mstrip"><p class="mcap">More screens</p><div class="mscroll">${[['ms-login.jpg','Welcome'],['ms-expenses.jpg','Expenses'],['ms-bills.jpg','Bills'],['ms-split.jpg','Split'],['ms-savings.jpg','Savings goals'],['ms-insights2.jpg','Smart insights']].map(f=>`<figure><img class="msh" src="${f[0]}" alt="${f[1]} screen"><figcaption>${f[1]}</figcaption></figure>`).join('')}</div></div>
 <div class="res"><span class="lab">// Result</span><p style="margin-top:10px">Prototype testing with 18 participants in Bangalore and Mumbai.</p><div class="rg"><div><b>94%</b><span>Task completion across six core flows</span></div><div><b>4.8/5</b><span>Average satisfaction rating</span></div><div><b>87%</b><span>Said they'd switch from their current finance app</span></div></div></div>`},
-{id:'easeout',t:'EaseOut',y:'2025',kind:'Mobile app',tags:['UX research','Accessibility','Mobile app','UI design'],cover:'eo-home.jpg',coverHtml:'<div class="im rv eoc"><img src="eo-splash.jpg" alt=""><img src="eo-home.jpg" alt=""><img src="eo-details.jpg" alt=""></div>',
+{id:'easeout',t:'EaseOut',y:'2025',kind:'Mobile app',tags:['UX research','Accessibility','Mobile app','UI design'],cover:'eo-home.jpg',coverHtml:'<div class="im rv eol"><img src="eo-logo.png" alt="EaseOut logo"></div>',
  sub:'A restroom finder that helps commuters, travellers and people with accessibility needs find a clean, safe toilet fast.',
  meta:[['Role','Product designer (solo)'],['Timeline','Sep–Nov 2025'],['Tools','Figma'],['Platform','Mobile']],
  hero:'<div class="eoc" style="border-radius:6px;min-height:clamp(320px,42vw,560px);padding:clamp(24px,4vw,56px)"><img src="eo-splash.jpg" alt="EaseOut splash screen"><img src="eo-home.jpg" alt="EaseOut home: nearby restrooms with ratings"><img src="eo-nav.jpg" alt="EaseOut map navigation"></div>',
