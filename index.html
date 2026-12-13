@@ -190,6 +190,8 @@ section{padding:clamp(72px,10vw,150px) 0}
 .eoc img:nth-child(2){transform:translateY(-14px)}
 .eop{background:none}.eop img{border-radius:14px;border:1px solid var(--line)}
 .card .im.eol{background:#dcf6f5;position:relative}.card .eol img{position:absolute;inset:0;margin:auto;width:auto;height:62%;max-width:80%;object-fit:contain}
+.card .im.mml{position:relative;container-type:inline-size;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.04) 22px 24px),radial-gradient(ellipse 70% 90% at 85% 95%,#f47a2a 0%,#b8400f 28%,#4a1206 58%,#0d0404 85%)}
+.mmw{position:absolute;inset:0;margin:auto;height:fit-content;width:fit-content;color:#fff;font:700 10cqw/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.02em}
 .lgc,.card .im.lgc{background:radial-gradient(circle at 15% 0%,rgba(150,190,255,.28),transparent 50%),radial-gradient(circle at 90% 100%,rgba(230,170,255,.28),transparent 50%),#1b1b1f;display:grid;place-items:center}
 .card .lgc img{width:min(46%,280px);height:auto;object-fit:contain}
 @media(max-width:680px){.grid{grid-template-columns:1fr}}
@@ -437,7 +439,7 @@ const P=[
 <div class="gal g4"><figure class="cimg"><video src="qween-colour.mp4" poster="qween-colour-poster.webp" muted loop playsinline controls preload="none" style="aspect-ratio:9/16;object-fit:cover"></video><figcaption>Find your colour reel</figcaption></figure><figure class="cimg"><video src="qween-love.mp4" poster="qween-love-poster.jpg" muted loop playsinline controls preload="none" style="aspect-ratio:1"></video><figcaption>Love persona reel</figcaption></figure><figure class="cimg"><video src="qween-earrings.mp4" poster="qween-earrings-poster.jpg" muted loop playsinline controls preload="none" style="aspect-ratio:9/16;object-fit:cover"></video><figcaption>Her Grand Arrival earrings</figcaption></figure><figure class="cimg"><video src="qween-billboard.mp4" poster="qween-billboard-poster.jpg" muted loop playsinline controls preload="none" style="aspect-ratio:9/16;object-fit:cover"></video><figcaption>7 Colours of Gold billboard</figcaption></figure></div>
 <div class="gal g3"><figure class="cimg"><img src="qween-tennis.webp" alt="Model wearing a diamond tennis necklace" style="aspect-ratio:4/5;object-fit:cover"></figure><figure class="cimg"><img src="qween-jhumka.webp" alt="Model wearing a gold jhumka" style="aspect-ratio:4/5;object-fit:cover"></figure><figure class="cimg"><img src="qween-blossom.webp" alt="Model wearing a flower-motif diamond collar" style="aspect-ratio:4/5;object-fit:cover"></figure></div>
 <div class="res"><span class="lab">// Scope</span><div class="rg"><div><b>3,000+</b><span>Designs at launch</span></div><div><b>7</b><span>Colours of gold to keep true</span></div><div><b>5</b><span>Shopper personas styled for</span></div></div></div>`},
-{id:'mindmeld',t:'MindMeld',y:'2025',kind:'Landing page',tags:['Web design','UI design','Landing page','AI'],cover:'mindmeld-hero.jpg',
+{id:'mindmeld',t:'MindMeld',y:'2025',kind:'Landing page',tags:['Web design','UI design','Landing page','AI'],cover:'mindmeld-hero.jpg',coverHtml:'<div class="im rv mml"><span class="mmw">MindMeld</span></div>',
  sub:'A landing page for an AI ideation tool, designed for the Flux Academy web design challenge.',
  meta:[['Role','Web designer'],['Year','Nov 2025'],['Tools','Figma'],['Context','Flux Academy challenge']],
  hero:'<div class="cimg"><img src="mindmeld-hero.jpg" alt="MindMeld landing page hero: Think Smarter. Create Faster."></div>',
