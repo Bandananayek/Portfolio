@@ -17,7 +17,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 "Geist Mo
 h1,h2,h3{font-family:Jaro,Impact,sans-serif;font-weight:400;color:var(--red);line-height:.9;margin:0;text-transform:uppercase}
 h2{font-size:clamp(48px,8vw,120px)}h3{font-size:clamp(26px,3vw,40px);line-height:1}
 p{margin:0 0 14px;max-width:62ch}a{color:inherit}img,video{display:block;max-width:100%}
-.w{max-width:1360px;margin:0 auto;padding:0 max(3.5vw,16px)}
+.w{max-width:none;margin:0;padding:0 clamp(16px,2.2vw,44px)}
 .lab{color:var(--red);text-transform:uppercase;font-size:13px;letter-spacing:.02em}
 .up{text-transform:uppercase}
 section{padding:clamp(72px,10vw,150px) 0}
@@ -50,15 +50,15 @@ section{padding:clamp(72px,10vw,150px) 0}
 <main id="home-view">
 <style>
 .hero{padding:clamp(28px,4vw,56px) 0 0}
-.htop{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:20px 40px;align-items:center}
-.word{font-size:clamp(72px,12.5vw,210px);line-height:.8;letter-spacing:-.01em}
+.htop{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:20px 40px;align-items:end}
+.word{font-size:clamp(72px,16vw,340px);line-height:.8;letter-spacing:-.01em}
 .hside{color:var(--red);text-transform:uppercase;font-size:clamp(14px,1.3vw,17px);line-height:1.6}
 .hside p{margin:0 0 22px}
 .hmeta{display:flex;justify-content:space-between;gap:12px;font-size:13px}
 .dots span{display:inline-block;width:5px;height:5px;background:var(--red);margin-right:4px;animation:bl 1.4s infinite}
 .dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}
 @keyframes bl{50%{opacity:.2}}
-.feat{position:relative;display:block;margin-top:clamp(28px,4vw,56px);background:var(--red);border-radius:6px;overflow:hidden;aspect-ratio:16/8;min-height:360px;clip-path:polygon(0 0,calc(100% - 60px) 0,100% 60px,100% 100%,0 100%);text-decoration:none}
+.feat{position:relative;display:block;margin-top:clamp(28px,4vw,56px);background:var(--red);border-radius:6px;overflow:hidden;aspect-ratio:16/8;min-height:360px;max-height:88vh;width:100%;clip-path:polygon(0 0,calc(100% - 60px) 0,100% 60px,100% 100%,0 100%);text-decoration:none}
 .fimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 30%;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .feat:hover .fimg{transform:scale(1.04)}
 .fov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:clamp(20px,3.4vw,48px);color:var(--bg);background:linear-gradient(90deg,rgba(20,3,3,.75),rgba(20,3,3,.25) 45%,transparent 65%);max-width:none}
@@ -291,7 +291,7 @@ section{padding:clamp(72px,10vw,150px) 0}
 </section>
 
 <section class="amsec" style="padding-top:60px;position:relative">
-  <div class="w" style="display:block;position:relative"><span class="dd sun hm" data-dd="sun" style="left:-6px;top:-50px;--s:42px"></span><span class="dd hm" data-dd="star" style="left:30%;top:-40px;--s:22px;--d:5s"></span><span class="dd hm" data-dd="moon" style="right:-10px;bottom:-46px;--s:34px;--d:8s"></span><span class="dd hm" data-dd="star" style="right:24%;bottom:-34px;--s:18px;--d:6s"></span><a class="ame" href="#me" data-cat>
+  <div class="w" style="display:block;position:relative"><span class="dd sun hm" data-dd="sun" style="left:4px;top:-50px;--s:42px"></span><span class="dd hm" data-dd="star" style="left:30%;top:-40px;--s:22px;--d:5s"></span><span class="dd hm" data-dd="moon" style="right:4px;bottom:-46px;--s:34px;--d:8s"></span><span class="dd hm" data-dd="star" style="right:24%;bottom:-34px;--s:18px;--d:6s"></span><a class="ame" href="#me" data-cat>
     <img class="amp" src="me-portrait.jpg" alt="Bandana Nayek">
     <div class="amt"><span class="lab">// About me</span><p>Off screen, I'm on my bike before sunrise, trekking above the clouds, painting, or chasing sunsets with my camera. And always home to Leo, my cat.</p><span class="amk">Read more about me →</span></div>
     <div class="amg"><img src="me-bike.jpg" alt="My bike in morning fog"><img src="me-leo.jpg" alt="Me with my cat Leo"><img src="art-lotus.jpg" alt="My lotus watercolour"><img src="ph-tree.jpg" alt="Sunset behind a tree"></div>
